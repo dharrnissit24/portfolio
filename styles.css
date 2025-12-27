@@ -1,0 +1,76 @@
+/* GENERAL STYLES */
+{ margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; background: #f4f9ff; color: #333; }
+.container { width: 90%; max-width: 1100px; margin: auto; }
+
+/* NAVBAR */
+.navbar {
+    background: #222;
+    color: #fff;
+    padding: 15px 0;
+}
+.navbar .logo { float: left; font-size: 26px; font-weight: 600; }
+nav ul { list-style: none; float: right; }
+nav ul li { display: inline-block; margin-left: 22px; }
+nav ul li a { color: #fff; text-decoration: none; font-size: 17px; }
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(135deg, #0066cc, #0099ff);
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+}
+.hero h2 span { color: #ffdd00; }
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #ffdd00;
+    color: #000;
+    padding: 10px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* ABOUT SECTION */
+.about {
+    background: #fff;
+    padding: 50px 0;
+}
+.about h2 { text-align: center; margin-bottom: 15px; color: #0066cc; }
+.about p { text-align: center; font-size: 18px; }
+
+/* SKILLS SECTION */
+.skills { padding: 50px 0; }
+.skills h2 { text-align: center; margin-bottom: 25px; color: #0066cc; }
+.skill-box { margin: 12px 0; }
+.skill-box h3 { margin-bottom: 8px; font-size: 18px; }
+.skill-bar {
+    width: 100%; height: 25px; border-radius: 20px; overflow: hidden;
+    background: #ddd; position: relative;
+}
+.skill-bar span {
+    position: absolute; right: 12px; top: 2px; font-size: 14px; font-weight: bold; color: #fff;
+}
+.skill-bar.html { background: linear-gradient(90deg, #e34c26 90%, #ddd 10%); }
+.skill-bar.css { background: linear-gradient(90deg, #264de4 85%, #ddd 15%); }
+.skill-bar.js { background: linear-gradient(90deg, #f0db4f 75%, #ddd 25%); color: #000; }
+.skill-bar.react { background: linear-gradient(90deg, #61dafb 70%, #ddd 30%); }
+
+/* PROJECTS SECTION */
+.projects { background: #fff; padding: 50px 0; }
+.projects h2 { text-align: center; margin-bottom: 25px; color: #0066cc; }
+.project-card {
+    background: #eef6ff; border-radius: 10px;
+    padding: 20px; margin: 15px 0;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+.project-card h3 { margin-bottom: 10px; }
+
+/* FOOTER */
+footer {
+    text-align: center; background: #222;
+    color: #fff; padding: 20px 0;
+}
+footer a { color: #ffdd00; text-decoration: none; }
